@@ -1,0 +1,16 @@
+{
+  "name": "bigquery-analytics-demo",
+  "version": "1.0.0",
+  "description": "Google BigQuery + Cloud Functions + React Analytics Dashboard",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "setup":    "npm run setup  --prefix backend",
+    "seed":     "npm run seed   --prefix backend",
+    "backend":  "npm run dev    --prefix backend",
+    "frontend": "npm start      --prefix frontend",
+    "dev":      "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

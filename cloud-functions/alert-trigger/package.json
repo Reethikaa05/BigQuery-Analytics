@@ -1,0 +1,10 @@
+{
+  "name": "alert-trigger",
+  "version": "1.0.0",
+  "description": "Cloud Function: Monitor BigQuery for anomalies and write alerts",
+  "main": "index.js",
+  "dependencies": {
+    "@google-cloud/bigquery": "^7.3.0"
+  },
+  "engines": { "node": "20" }
+}

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables & credentials
+.env
+backend/.env
+backend/credentials.json
+credentials.json
+
+# Mock database (auto-generated on startup)
+backend/mock-db.json
+
+# Build output
+frontend/build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
